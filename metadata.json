@@ -1,0 +1,7 @@
+{
+  "name": "OpsFlow: Restaurant Manager AI",
+  "description": "一个游戏化的、由 AI 驱动的餐厅经理工作流助手，用于标准化日常运营、生成会议议程并优化团队绩效。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
